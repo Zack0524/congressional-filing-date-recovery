@@ -1,0 +1,36 @@
+leak items 26 in primary 23 in cutoff cohort 16
+
+A-small primary hits exact 1/1876, 7d 32/1876, 30d 86/1876
+  arm B: 7d 9/1876, 30d 28/1876; own shuffled 7d 0.45% 30d 1.55%
+  arm C: 7d 7/1876, 30d 25/1876; own shuffled 7d 0.43% 30d 1.51%
+  excl leaks n=1853: A 7d 1.67%, A-B 7d 1.19 [0.53, 1.93]
+  cutoff n=556: normal 30d 30/556, prompted 7/556; paired drop 4.1 [2.4, 6.0]; prompted own shuffled 30d 1.14%; normal own shuffled 30d 3.32%
+  cutoff targets >=2023-02-01 n=542: normal 29 (5.4%), prompted 6 (1.1%)
+
+A-medium primary hits exact 6/1876, 7d 50/1876, 30d 148/1876
+  arm B: 7d 11/1876, 30d 37/1876; own shuffled 7d 0.58% 30d 1.71%
+  arm C: 7d 6/1876, 30d 32/1876; own shuffled 7d 0.57% 30d 1.68%
+  excl leaks n=1853: A 7d 2.59%, A-B 7d 2.00 [1.06, 2.98]
+  cutoff n=556: normal 30d 59/556, prompted 21/556; paired drop 6.8 [4.1, 9.6]; prompted own shuffled 30d 2.00%; normal own shuffled 30d 3.68%
+  cutoff targets >=2023-02-01 n=542: normal 59 (10.9%), prompted 20 (3.7%)
+
+A-large primary hits exact 7/1876, 7d 94/1876, 30d 215/1876
+  arm B: 7d 11/1876, 30d 37/1876; own shuffled 7d 0.44% 30d 1.61%
+  arm C: 7d 11/1876, 30d 30/1876; own shuffled 7d 0.45% 30d 1.66%
+  excl leaks n=1853: A 7d 4.96%, A-B 7d 4.37 [3.17, 5.67]
+  cutoff n=556: normal 30d 62/556, prompted 19/556; paired drop 7.7 [5.0, 10.8]; prompted own shuffled 30d 2.09%; normal own shuffled 30d 3.38%
+  cutoff targets >=2023-02-01 n=542: normal 60 (11.1%), prompted 18 (3.3%)
+
+=== cutoff sensitivity (Large) ===
+all: n=556 normal 62/556 (11.2%) prompted 19/556 (3.4%) drop 7.7 [5.0, 10.8] prompted shuffled 2.1%
+clean: n=540 normal 59/540 (10.9%) prompted 18/540 (3.3%) drop 7.6 [4.8, 10.6] prompted shuffled 2.0%
+>30d all: n=542 normal 60/542 (11.1%) prompted 18/542 (3.3%) drop 7.7 [5.0, 10.7] prompted shuffled 2.0%
+>30d clean: n=526 normal 57/526 (10.8%) prompted 17/526 (3.2%) drop 7.6 [4.8, 10.6] prompted shuffled 2.0%
+
+=== pilot exclusion (Large) ===
+primary excl pilot: n=1836 A 92 (5.01%) B 11 (0.60%) A-B 4.41 [3.18, 5.76]
+primary excl pilot+leak: n=1814 A 90 (4.96%) B 11 (0.61%) A-B 4.36 [3.16, 5.72]
+cutoff excl pilot: n=536 normal 60/536 (11.2%) prompted 19/536 (3.5%) drop 7.6 [5.0, 10.6] prompted shuffled 1.9%
+cutoff excl pilot+leak: n=521 normal 57/521 (10.9%) prompted 18/521 (3.5%) drop 7.5 [4.7, 10.5] prompted shuffled 1.9%
+cutoff excl pilot+leak+boundary: n=518 normal 56/518 (10.8%) prompted 17/518 (3.3%) drop 7.5 [4.7, 10.6] prompted shuffled 1.9%
+pilot in primary 40 pilot in cutoff 20 pilot∩leak 1

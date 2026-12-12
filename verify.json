@@ -1,0 +1,112 @@
+{
+  "corpus_sha256": "dbba32ecdd14669bf7ef05f7ff48d84811f3ca06478cd60831749fd4e0a98360",
+  "cohorts": {
+    "total": 2182,
+    "stratified": 1980,
+    "census": 202,
+    "primary_before_2026_06": 1876,
+    "june_2026_excluded": 15,
+    "after_cutoff_from_2026_07": 291,
+    "cutoff_condition_2023_01_to_2026_05": 556
+  },
+  "answers": {
+    "A-small-A": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-small-B": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-small-C": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-small-cutoff": {
+      "expected": 556,
+      "answered": 556,
+      "prompt_hash_ok": 556,
+      "served_model_ok": 556,
+      "guess_matches_raw": 556,
+      "transport_errors": 0
+    },
+    "A-medium-A": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-medium-B": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-medium-C": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-medium-cutoff": {
+      "expected": 556,
+      "answered": 556,
+      "prompt_hash_ok": 556,
+      "served_model_ok": 556,
+      "guess_matches_raw": 556,
+      "transport_errors": 0
+    },
+    "A-large-A": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-large-B": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-large-C": {
+      "expected": 2182,
+      "answered": 2182,
+      "prompt_hash_ok": 2182,
+      "served_model_ok": 2182,
+      "guess_matches_raw": 2182,
+      "transport_errors": 0
+    },
+    "A-large-cutoff": {
+      "expected": 556,
+      "answered": 556,
+      "prompt_hash_ok": 556,
+      "served_model_ok": 556,
+      "guess_matches_raw": 556,
+      "transport_errors": 0
+    }
+  },
+  "failures": [],
+  "failure_count": 0
+}
