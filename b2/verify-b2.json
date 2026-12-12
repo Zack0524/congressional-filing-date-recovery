@@ -1,0 +1,14 @@
+{
+  "condition": "B2 (post-hoc, not preregistered)",
+  "primary_items": 1876,
+  "answer_lines": 1876,
+  "final_answers": 1876,
+  "missing": 0,
+  "outside_primary": 0,
+  "transport_errors_in_any_line": 0,
+  "prompt_hash_ok": 1876,
+  "served_model_ok": 1876,
+  "guess_matches_raw": 1876,
+  "configured_model": "claude-opus-5-5",
+  "failures": 0
+}
