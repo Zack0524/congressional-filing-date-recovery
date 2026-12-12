@@ -25,6 +25,7 @@ python3 -I sensitivity.py out pilot_ids.json  # sensitivity analyses below
   - 2,182 reports in total: 1,980 stratified and 202 census.
   - 1,876 before June 2026, 15 in June 2026 (excluded) and 291 from July 1, 2026.
   - 556 in the simulated-cutoff condition.
+  - The preregistration's 200 and 289 came from a dry run before two Dec 10 House reports (20036867, 20038015) were first observed on Dec 11; the unchanged SQL then gave 202 and 291. The primary set and the cutoff subset are unaffected. README.md has the detail.
 - **Input-to-output matching:** for all 21,306 final answers (3 models × (3 × 2,182 + 556)), each of these holds:
   - the prompt hash recomputed from the corpus text matches the stored hash;
   - the served model equals the configured model;

@@ -30,6 +30,8 @@ By filing date:
 - 15 were filed in June 2026. They stay in the corpus but are excluded from the analyses.
 - 291 were filed from July 1 to Dec 10, 2026: 89 from the sample plus the 202 added.
 
+**Counts versus the preregistration.** `PREREGISTRATION.md` says 200 reports were added after the cutoff and 289 were filed after the cutoff month. Those figures came from a read-only dry run on the morning of Dec 11. The corpus was built that evening with the same, unchanged SQL. By then Veridion had first observed two more House reports filed on Dec 10 (documents 20036867 and 20038015, first observed Dec 11 at 14:11 UTC). One entered the 2026 year sample and moved a later-2026 report into the post-cutoff group; the other joined that group directly. The result is 202 added reports, 291 filed after the cutoff month and 2,182 in total. All three reports involved were filed after June 2026, so neither the primary set (1,876) nor the simulated-cutoff subset (556) changed.
+
 **Conditions.**
 
 - **A (primary):** dates redacted; everything else kept.
