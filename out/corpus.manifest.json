@@ -1,0 +1,17 @@
+{
+  "built_at": "2026-12-11T21:34:24.321Z",
+  "sample_sql_sha256": "0e9830b4bfe01598f0b2af1fe7c62d4f4858b8fee2d13a57fad1a6273e70234e",
+  "redact_module_sha256": "191fca96f64890a6a646e37de15e24ace5c5c8743027d4b8d17e3cb8fd90db7a",
+  "corpus_sha256": "dbba32ecdd14669bf7ef05f7ff48d84811f3ca06478cd60831749fd4e0a98360",
+  "items": 2182,
+  "rows": 27740,
+  "by_cohort_source": {
+    "stratified:house_clerk": 1560,
+    "census:house_clerk": 158,
+    "stratified:senate_efd": 420,
+    "census:senate_efd": 44
+  },
+  "max_lines_per_prompt": 40,
+  "residual_date_leaks": 0,
+  "residual_date_leak_examples": []
+}
