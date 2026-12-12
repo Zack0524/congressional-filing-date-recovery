@@ -79,6 +79,11 @@ Added 2026-12-12 after external review. B2 is condition B with the asset-class l
   - There are 0 missing answers, 0 invalid answers, 0 transport errors and 0 failures (`b2/verify-b2.json`).
 - **Total checked:** 21,306 original answers plus 1,876 B2 answers, 23,182 in all.
 - **Comparison:** `sensitivity/compare_b2.py`, re-run locally from the saved outputs, reproduces the workflow's `b2/b2-results.json` exactly.
+- **Independent re-check** (`b2/RECHECK-independent.md`): a separate implementation recorded its estimates before opening `b2-results.json` or `compare_b2.py`.
+  - All 12 hit counts and both quality counts matched.
+  - 1,876 of 1,876 B2 prompt hashes matched.
+  - Four 30-day interval endpoints differed by 0.13 to 0.16 points because the random draws differ. Using the reference's draws reproduced all 24 endpoints.
+  - It noted two scoring-rule differences in `compare_b2.py`, which affected zero reports in this run: missing B2 items are dropped before scoring, and non-padded dates are accepted.
 
 ```
 node sensitivity/verify-b2.mjs out/corpus.jsonl b2/answers-A-large-B2.jsonl models.example.json

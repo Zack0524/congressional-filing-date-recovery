@@ -45,7 +45,7 @@ By filing date:
 **Statistics.**
 
 - **Intervals:** 95% intervals come from a bootstrap that resamples filers with all their reports (2,000 draws). Paired items stay together.
-- **Baselines:** each accuracy has a shuffled baseline, made from the same condition's guesses shuffled across reports.
+- **Baselines:** each accuracy has a shuffled baseline. It takes the same condition's guesses, draws them at random with replacement, matches them to reports, and averages over 200 rounds. A strict permutation has the same expected value; the independent B2 re-check got 1.68% where we report 1.66%.
 - **Invalid answers** count as wrong.
 - **What the intervals cover:** there is one response per item, so the intervals reflect the sampling of reports, not variation between generations.
 
@@ -98,7 +98,7 @@ Invalid answers on these reports: Small gave 7 in A and 53 in B, Medium gave 2 i
 
 **Checks and limits.**
 
-- **Independent re-check.** A separate re-implementation, run on the saved outputs, reproduced every point estimate. Interval endpoints differ by at most 0.1 points because the bootstrap draws differ. The released scorer reproduces the workflow's tables byte for byte.
+- **Independent re-check.** A separate re-implementation, run on the saved outputs, reproduced every point estimate. Interval endpoints differ by at most 0.1 points because the bootstrap draws differ. The released scorer reproduces the workflow's tables byte for byte. The post-hoc B2 comparison was also re-implemented independently, with its estimates recorded before our results were opened. All 12 hit counts matched, and the interval endpoints matched when the same random draws were used (`b2/RECHECK-independent.md`).
 - **Residual date information.**
   - **What the audit found:** 17 condition-A inputs with date fragments the redaction missed. Examples: "bought on 5/1", two-digit bond maturities, and one URL containing a sequential document ID.
   - **Broader screen:** it flags 26 inputs, 23 in the primary set and 16 in the cutoff subset.
